@@ -29,7 +29,7 @@ A WebSocket server built on ASP.NET Core's native WebSocket support. It keeps tr
 | `GHLearning.EasyWebSocket.Infrastructure` | Connection manager, receive handler, WebSocket service, token provider |
 | `GHLearning.EasyWebSocket.SharedKernel` | `ITokenProvider` |
 | `GHLearning.EasyWebSocket.WebSocketServer` | `UsersController`, `/ws` endpoint, `UserWebSocketMonitoringService` |
-| `tests/*` | Application and infrastructure tests |
+| `tests/*` | Application, infrastructure and WebSocket server tests (in-memory test server) |
 
 ## Configure the middleware
 

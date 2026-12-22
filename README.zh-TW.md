@@ -29,7 +29,7 @@
 | `GHLearning.EasyWebSocket.Infrastructure` | 連線管理、接收處理、WebSocket 服務、token provider |
 | `GHLearning.EasyWebSocket.SharedKernel` | `ITokenProvider` |
 | `GHLearning.EasyWebSocket.WebSocketServer` | `UsersController`、`/ws` 端點、`UserWebSocketMonitoringService` |
-| `tests/*` | 應用層與基礎設施層測試 |
+| `tests/*` | 應用層、基礎設施層與 WebSocket 伺服器測試（記憶體內測試伺服器） |
 
 ## 設定中介軟體
 
