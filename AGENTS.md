@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-easywebsocket**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-websocket-sample**.
 
 ## Read the README first
 
@@ -15,19 +15,19 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-easywebsocket`
-- Solution: `GHLearning.EasyWebSocket.sln`
+- GitHub: `gordon-hung/ghlearning-websocket-sample`
+- Solution: `GHLearning.WebSocketSample.sln`
 - Target framework: .NET 11 (`net11.0`), defined once in `Directory.Build.props` together with `ImplicitUsings` and `Nullable`. Do not add `<TargetFramework>` to individual project files.
 - Root namespace: `GHLearning.*`. Keep namespaces aligned with project and folder names.
 - Projects:
-  - `src/GHLearning.EasyWebSocket.Application/GHLearning.EasyWebSocket.Application.csproj` (library/app)
-  - `src/GHLearning.EasyWebSocket.Core/GHLearning.EasyWebSocket.Core.csproj` (library/app)
-  - `src/GHLearning.EasyWebSocket.Infrastructure/GHLearning.EasyWebSocket.Infrastructure.csproj` (library/app)
-  - `src/GHLearning.EasyWebSocket.SharedKernel/GHLearning.EasyWebSocket.SharedKernel.csproj` (library/app)
-  - `src/GHLearning.EasyWebSocket.WebSocketServer/GHLearning.EasyWebSocket.WebSocketServer.csproj` (web)
-  - `tests/GHLearning.EasyWebSocket.ApplicationTests/GHLearning.EasyWebSocket.ApplicationTests.csproj` (tests)
-  - `tests/GHLearning.EasyWebSocket.InfrastructureTests/GHLearning.EasyWebSocket.InfrastructureTests.csproj` (tests)
-  - `tests/GHLearning.EasyWebSocket.WebSocketServerTests/GHLearning.EasyWebSocket.WebSocketServerTests.csproj` (tests)
+  - `src/GHLearning.WebSocketSample.Application/GHLearning.WebSocketSample.Application.csproj` (library/app)
+  - `src/GHLearning.WebSocketSample.Core/GHLearning.WebSocketSample.Core.csproj` (library/app)
+  - `src/GHLearning.WebSocketSample.Infrastructure/GHLearning.WebSocketSample.Infrastructure.csproj` (library/app)
+  - `src/GHLearning.WebSocketSample.SharedKernel/GHLearning.WebSocketSample.SharedKernel.csproj` (library/app)
+  - `src/GHLearning.WebSocketSample.WebSocketServer/GHLearning.WebSocketSample.WebSocketServer.csproj` (web)
+  - `tests/GHLearning.WebSocketSample.ApplicationTests/GHLearning.WebSocketSample.ApplicationTests.csproj` (tests)
+  - `tests/GHLearning.WebSocketSample.InfrastructureTests/GHLearning.WebSocketSample.InfrastructureTests.csproj` (tests)
+  - `tests/GHLearning.WebSocketSample.WebSocketServerTests/GHLearning.WebSocketSample.WebSocketServerTests.csproj` (tests)
 
 ## Build and test
 

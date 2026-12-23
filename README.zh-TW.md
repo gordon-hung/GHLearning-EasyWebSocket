@@ -1,6 +1,6 @@
-# ghlearning-easywebsocket
+# ghlearning-websocket-sample
 
-[![.NET](https://github.com/gordon-hung/ghlearning-easywebsocket/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-easywebsocket/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-easywebsocket) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-easywebsocket/graph/badge.svg?token=rqKiWySfaW)](https://codecov.io/github/gordon-hung/ghlearning-easywebsocket)
+[![.NET](https://github.com/gordon-hung/ghlearning-websocket-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-websocket-sample/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-websocket-sample) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-websocket-sample/graph/badge.svg?token=rqKiWySfaW)](https://codecov.io/github/gordon-hung/ghlearning-websocket-sample)
 
 [English](README.md) | **繁體中文**
 
@@ -24,11 +24,11 @@
 
 | 專案 | 職責 |
 |---|---|
-| `GHLearning.EasyWebSocket.Core` | `IUserConnection`、`IUserConnectionManager`、`IUserWebSocketService`、訊息模型（`UserMessage`、風險與類型） |
-| `GHLearning.EasyWebSocket.Application` | MediatR 處理器：登入、傳送給使用者、傳送給所有人、強制斷線 |
-| `GHLearning.EasyWebSocket.Infrastructure` | 連線管理、接收處理、WebSocket 服務、token provider |
-| `GHLearning.EasyWebSocket.SharedKernel` | `ITokenProvider` |
-| `GHLearning.EasyWebSocket.WebSocketServer` | `UsersController`、`/ws` 端點、`UserWebSocketMonitoringService` |
+| `GHLearning.WebSocketSample.Core` | `IUserConnection`、`IUserConnectionManager`、`IUserWebSocketService`、訊息模型（`UserMessage`、風險與類型） |
+| `GHLearning.WebSocketSample.Application` | MediatR 處理器：登入、傳送給使用者、傳送給所有人、強制斷線 |
+| `GHLearning.WebSocketSample.Infrastructure` | 連線管理、接收處理、WebSocket 服務、token provider |
+| `GHLearning.WebSocketSample.SharedKernel` | `ITokenProvider` |
+| `GHLearning.WebSocketSample.WebSocketServer` | `UsersController`、`/ws` 端點、`UserWebSocketMonitoringService` |
 | `tests/*` | 應用層、基礎設施層與 WebSocket 伺服器測試（記憶體內測試伺服器） |
 
 ## 設定中介軟體
@@ -60,7 +60,7 @@ app.UseWebSockets(webSocketOptions);
 ```bash
 dotnet build
 dotnet test
-dotnet run --project src/GHLearning.EasyWebSocket.WebSocketServer
+dotnet run --project src/GHLearning.WebSocketSample.WebSocketServer
 ```
 
 ## 給 AI agent
